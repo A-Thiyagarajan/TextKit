@@ -1,0 +1,14 @@
+{
+  "name": "textkit-browser-studio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node server.js",
+    "build": "node scripts/build.mjs",
+    "test": "node --test",
+    "check": "node --check app.js && node --check tools.js && node --check routes.js && node --check storage.js && node --check zip.js && node --check server.js && node --check scripts/build.mjs",
+    "test:browser": "node tests/browser-smoke.mjs",
+    "test:production": "npm run build && node tests/browser-smoke.mjs --production"
+  }
+}
